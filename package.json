@@ -1,0 +1,17 @@
+{
+  "name": "video-editting-tool",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "207 template video dựng bằng code: explainer-video (115) và lemo-opuscar (92).",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "setup": "node setup.mjs",
+    "gallery": "node explainer-video/core/render/server.mjs",
+    "explainer:build": "node explainer-video/core/build-film.mjs",
+    "explainer:check": "node explainer-video/core/render/readcheck.mjs",
+    "lemo:still": "node lemo-opuscar/core/render/still.mjs",
+    "lemo:video": "node lemo-opuscar/core/render/video.mjs",
+    "test": "npm --prefix explainer-video test"
+  }
+}

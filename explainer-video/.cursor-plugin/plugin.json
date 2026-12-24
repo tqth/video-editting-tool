@@ -1,0 +1,7 @@
+{
+  "name": "explainer-video",
+  "displayName": "Explainer Video Studio",
+  "version": "4.0.0",
+  "description": "Replicate 80+ iconic YouTube 3D & animation styles from Vox, Hoog, Fern, 3Blue1Brown and more in pure code at $0 AI generation cost. Choose from 115 deterministic templates across 8 categories, including developer 3D launches, CLI demos and Shorts.",
+  "skills": ["./skills/explainer-video"]
+}
